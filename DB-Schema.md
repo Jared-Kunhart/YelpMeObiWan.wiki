@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/89172742/161354327-d9be8108-3aa6-4a67-88a1-4ee2d65ca47c.png)
+![image](https://user-images.githubusercontent.com/89172742/161361965-9dd3853a-494c-461e-9c5f-4aee049a0592.png)
 
 # **Database Schema**
 
