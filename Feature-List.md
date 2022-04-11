@@ -19,11 +19,11 @@
 * User can edit & delete a review of a business
 * User can submit a rating along with their review
 
-### 3. Search
+### 3. BONUS Search
 ***
 * Users can search for businesses by name and/or location
 
-### 4. Like/Bookmark for Business
+### 4. BONUS Like/Bookmark for Business
 ***
 * Users can save/like/bookmark a business
 
