@@ -36,3 +36,5 @@
 ### 6. Bonus: AWS Upload
 ***
 * TBD
+
+![image](https://user-images.githubusercontent.com/89172742/170353477-184dc6eb-eee8-48f1-8c1b-f31e1bd504b8.png)
